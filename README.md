@@ -1,18 +1,26 @@
 # 📦 Enterprise Supply Chain Demand Forecasting & Inventory Optimization Platform
 
-An end-to-end AI-powered platform that forecasts product demand, optimizes inventory levels, detects supply chain risk, and explains its own predictions — built on real Walmart (M5) sales data enriched with a synthetic supplier/warehouse layer.
+> An end-to-end AI-powered platform that forecasts product demand, optimizes inventory levels, detects supply chain risk, and explains its own predictions — built on real Walmart (M5) sales data enriched with a synthetic supplier and warehouse layer.
+
+![Python](https://img.shields.io/badge/Python-3.10+-blue)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-teal)
+![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red)
+![CatBoost](https://img.shields.io/badge/Model-CatBoost-orange)
+![SHAP](https://img.shields.io/badge/Explainability-SHAP-yellow)
 
 ---
 
-## 🎯 Project Overview
+## 🎯 Overview
 
-Retailers managing thousands of products across multiple warehouses face a constant balancing act: too little stock causes stockouts and lost sales, too much stock ties up capital and warehouse space. This project builds a machine learning system that:
+Retailers managing thousands of products across multiple warehouses face a constant balancing act — too little stock causes stockouts and lost sales, too much stock ties up capital and warehouse space.
 
-- Predicts future product demand using **CatBoost**
-- Converts those predictions into concrete inventory decisions (Reorder Point, Safety Stock, EOQ)
-- Flags supply chain risk (stockout risk, overstock risk, slow-moving inventory, supplier delay risk)
-- Explains *why* the model predicted what it predicted, using **SHAP**
-- Serves everything through a **FastAPI** backend and a **Streamlit** interactive dashboard
+This project builds a machine learning system that:
+
+- 📈 Predicts future product demand using a tuned **CatBoost** model
+- 📦 Converts predictions into concrete inventory decisions — **Reorder Point, Safety Stock, EOQ**
+- ⚠️ Flags supply chain risk — stockout risk, overstock risk, slow-moving inventory, supplier delay risk
+- 🔍 Explains *why* the model predicted what it predicted, using **SHAP**
+- 🖥️ Serves everything through a **FastAPI** backend and an interactive **Streamlit** dashboard
 
 ---
 
@@ -23,11 +31,11 @@ Retailers managing thousands of products across multiple warehouses face a const
 | Data Source | Kaggle M5 Forecasting — Accuracy (Walmart retail sales) |
 | Synthetic Data | Faker (suppliers, warehouses, inventory) |
 | Data Processing | Pandas, NumPy |
-| ML Model | CatBoost Regressor (tuned with Optuna — Bayesian optimization) |
+| ML Model | CatBoost Regressor, tuned with Optuna (Bayesian optimization) |
 | Explainability | SHAP |
 | Backend API | FastAPI |
 | Dashboard | Streamlit + Plotly |
-| Model Tracking | MLflow *(optional/future scope)* |
+| Model Tracking | MLflow *(future scope)* |
 
 ---
 
